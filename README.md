@@ -1,1 +1,2 @@
-# Template-02
+# Portfolio template
+Edit your name, role, about text, projects, experience, skills, social links, and email directly in `index.html`. Replace the gradient project placeholders with your own project screenshots in `style.css` or change each project card to use an `<img>`. The page includes responsive navigation, scroll reveals, and a subtle cursor glow. Change colors in the CSS values near the top of `style.css` if desired.
